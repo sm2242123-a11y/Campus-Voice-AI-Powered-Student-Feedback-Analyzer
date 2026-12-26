@@ -1,0 +1,36 @@
+Python
+
+pycache/
+*.py[cod]
+*.pkl
+
+Jupyter
+
+.ipynb_checkpoints/
+
+Virtual environment
+
+venv/
+.env
+
+Dataset files
+
+*.zip
+*.csv
+*.json
+*.jsonl
+*.parquet
+
+Model files
+
+*.pt
+*.pth
+*.h5
+*.keras
+*.bin
+*.safetensors
+
+Temporary files
+
+.DS_Store
+*.log
